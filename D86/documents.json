@@ -1,0 +1,50 @@
+[
+  {
+    "id": "doc1",
+    "text": "The company recorded revenue of 12 million dollars in 2022. Product sales contributed 8 million dollars, while service revenue contributed 4 million dollars."
+  },
+  {
+    "id": "doc2",
+    "text": "In 2023, the company generated total revenue of 15 million dollars. Product sales increased to 10 million dollars and service revenue reached 5 million dollars."
+  },
+  {
+    "id": "doc3",
+    "text": "The annual revenue report for 2024 shows total sales of 19 million dollars. Product revenue was 13 million dollars and service revenue was 6 million dollars."
+  },
+  {
+    "id": "doc4",
+    "text": "The company's sales growth was 25 percent in 2023 compared with 2022. Increased product demand was the primary reason for this improvement."
+  },
+  {
+    "id": "doc5",
+    "text": "Sales growth reached approximately 26.7 percent in 2024 compared with the previous year. Customer retention and product expansion contributed to revenue growth."
+  },
+  {
+    "id": "doc6",
+    "text": "Llama completed its early education at a local school. The student's education history includes primary and secondary schooling before higher studies."
+  },
+  {
+    "id": "doc7",
+    "text": "The machine learning team uses Python, pandas, NumPy and scikit-learn for data processing, model training and evaluation."
+  },
+  {
+    "id": "doc8",
+    "text": "A retrieval augmented generation system retrieves relevant documents from a knowledge base and provides the retrieved context to a language model."
+  },
+  {
+    "id": "doc9",
+    "text": "Vector databases store numerical embeddings and support semantic similarity search. They help retrieve documents even when the query uses different words."
+  },
+  {
+    "id": "doc10",
+    "text": "The company's marketing strategy includes social media campaigns, customer segmentation, email marketing and brand awareness activities."
+  },
+  {
+    "id": "doc11",
+    "text": "Customer satisfaction improved in 2024 because of faster support, improved product quality and better customer service."
+  },
+  {
+    "id": "doc12",
+    "text": "The finance department prepares annual revenue reports, sales summaries, business forecasts and financial performance analysis."
+  }
+]
