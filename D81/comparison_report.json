@@ -1,0 +1,60 @@
+{
+    "comparison": "Pure LLM vs Retrieval Augmented Generation",
+    "total_questions": 6,
+    "results": [
+        {
+            "question": "What is the difference between a list and a tuple?",
+            "pure_llm_answer": "List of tuples is a list of tuples in a list of tuples.",
+            "rag_answer": "a list is an ordered and immutable collection",
+            "retrieved_sources": [
+                "python_basics.txt"
+            ],
+            "retrieved_chunks": 1
+        },
+        {
+            "question": "What are the four principles of OOP?",
+            "pure_llm_answer": "i.e. opportunistic principles of opportunistic principles of opportunistic principles of opportunistic principles of opportunistic principles of opportunistic principles of opportunistic principles of opportunistic principles of opportunistic principles of opportunistic principles of opportunistic principles of opportunistic principles of opportunistic principles of opportunistic principles of op",
+            "rag_answer": "1. Encapsulation 2. Inheritance 3. Polymorphism 4. Abstraction",
+            "retrieved_sources": [
+                "python_oop.txt"
+            ],
+            "retrieved_chunks": 1
+        },
+        {
+            "question": "What is Pandas used for?",
+            "pure_llm_answer": "Pandas are a type of food used for food.",
+            "rag_answer": "data manipulation and data analysis",
+            "retrieved_sources": [
+                "python_libraries.txt",
+                "python_apis.txt"
+            ],
+            "retrieved_chunks": 2
+        },
+        {
+            "question": "What is FastAPI?",
+            "pure_llm_answer": "FastAPI",
+            "rag_answer": "a modern Python framework for building REST APIs",
+            "retrieved_sources": [
+                "python_apis.txt",
+                "python_apis.txt"
+            ],
+            "retrieved_chunks": 2
+        },
+        {
+            "question": "What is the purpose of Uvicorn?",
+            "pure_llm_answer": "To make a sand castle.",
+            "rag_answer": "to run FastAPI applications",
+            "retrieved_sources": [
+                "python_apis.txt"
+            ],
+            "retrieved_chunks": 1
+        },
+        {
+            "question": "What is the capital of Japan?",
+            "pure_llm_answer": "Tokyo",
+            "rag_answer": "I don't know based on the available documents.",
+            "retrieved_sources": [],
+            "retrieved_chunks": 0
+        }
+    ]
+}
